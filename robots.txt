@@ -1,0 +1,8 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /tmp/
+Disallow: /*?sessionid=
+Allow: /css/
+Allow: /images/
+
+Sitemap: https://www.seusite.com.br/sitemap.xml
